@@ -5,6 +5,7 @@ import android.content.*;
 import android.graphics.Color;
 import android.media.MediaMetadata;
 import android.media.session.*;
+import android.media.session.MediaController;
 import android.os.*;
 import android.provider.Settings;
 import android.view.*;
